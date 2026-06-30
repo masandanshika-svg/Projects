@@ -1,0 +1,6 @@
+{
+  "name": "Product Catalog",
+  "description": "A modern and visually attractive Product Catalog website featuring clean layout, smooth transitions, and elegant styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

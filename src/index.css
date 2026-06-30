@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom product card styling with nth-child targeting for a curated aesthetic vibe */
+.product-card {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  border-width: 1px;
+}
+
+/* Odd cards: Pure canvas white, ultra-thin neutral borders */
+.product-card:nth-child(odd) {
+  background-color: #ffffff;
+  border-color: #e4e4e7;
+}
+
+/* Even cards: Warm light-stone ash gray background, neutral borders */
+.product-card:nth-child(even) {
+  background-color: #f4f4f5;
+  border-color: #e4e4e7;
+}
+
+/* Rhythmic hover effects with subtle scaling and elevation */
+.product-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.05);
+}
+
+.product-card:nth-child(odd):hover {
+  background-color: #fafafa;
+  border-color: #71717a;
+}
+
+.product-card:nth-child(even):hover {
+  background-color: #ededf0;
+  border-color: #71717a;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #faf9f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 3px;
+}
